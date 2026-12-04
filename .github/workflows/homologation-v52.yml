@@ -1,0 +1,36 @@
+name: Homologation 5.2
+on:
+  push:
+    branches: [archive-v5.2]
+    paths:
+      - 'archive/v5.2/build.py'
+      - 'archive/v5.2/browser_smoke.py'
+      - '.github/workflows/homologation-v52.yml'
+permissions:
+  contents: read
+concurrency:
+  group: japan-v52-homologation
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruct and validate archive
+        run: |
+          python3 archive/v5.2/build.py
+          node --check dist-v52/app.js
+      - name: Install browser tests
+        run: |
+          python3 -m pip install playwright==1.56.0
+          python3 -m playwright install --with-deps chromium
+      - name: Browser smoke test
+        run: python3 archive/v5.2/browser_smoke.py
+      - name: Package validated static output
+        uses: actions/upload-artifact@v4
+        with:
+          name: japan-v52-validated
+          path: dist-v52/
+          include-hidden-files: true
+          retention-days: 7
