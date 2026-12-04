@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dpl_7UmYdu7QJzSiBBAgWrxSeyHMxWi3",
+    "url": "https://japan-enciclopedia-musicologica-ft4ayok4l-social-academy.vercel.app/",
+    "chars": 642578,
+    "title": "Japan — Enciclopédia Musicológica 4.2.1",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_7UmYdu7QJzSiBBAgWrxSeyHMxWi3/index.part00",
+        "chars": 300000,
+        "gitBlob": "5b1c8e57018a19864fe76b15a3decf873a69e3fb"
+      },
+      {
+        "file": "archive/vercel-history/dpl_7UmYdu7QJzSiBBAgWrxSeyHMxWi3/index.part01",
+        "chars": 300000,
+        "gitBlob": "98162b67e58a3a40d5dd218a98f65050995d25c8"
+      },
+      {
+        "file": "archive/vercel-history/dpl_7UmYdu7QJzSiBBAgWrxSeyHMxWi3/index.part02",
+        "chars": 42578,
+        "gitBlob": "e230af775de53441a6bd414b7e6d99d9f4f32782"
+      }
+    ]
+  },
+  {
+    "id": "dpl_BqpJ9ZXjxjT9Sj3fhTfgFTv1F9yx",
+    "url": "https://japan-enciclopedia-musicologica-8j6qwd0qs-social-academy.vercel.app/",
+    "chars": 630483,
+    "title": "Japan — Enciclopédia Musicológica 4.2",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_BqpJ9ZXjxjT9Sj3fhTfgFTv1F9yx/index.part00",
+        "chars": 300000,
+        "gitBlob": "ba84d2107dc32d5f32f7c7fd854f5c701e3264c6"
+      },
+      {
+        "file": "archive/vercel-history/dpl_BqpJ9ZXjxjT9Sj3fhTfgFTv1F9yx/index.part01",
+        "chars": 300000,
+        "gitBlob": "562346857016e54853022a41b435a7df89efe9c7"
+      },
+      {
+        "file": "archive/vercel-history/dpl_BqpJ9ZXjxjT9Sj3fhTfgFTv1F9yx/index.part02",
+        "chars": 30483,
+        "gitBlob": "dcf1e28de5e593fbf49384a416b8d6091643ab05"
+      }
+    ]
+  },
+  {
+    "id": "dpl_146MZogLbbGdi665stB7VhLnZwDA",
+    "url": "https://japan-enciclopedia-musicologica-jqxhnsjes-social-academy.vercel.app/",
+    "chars": 518527,
+    "title": "Japan — Enciclopédia Musicológica 4.1.1",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_146MZogLbbGdi665stB7VhLnZwDA/index.part00",
+        "chars": 300000,
+        "gitBlob": "6a974c1856ff780d4dc40b8b76163b24fccd69e7"
+      },
+      {
+        "file": "archive/vercel-history/dpl_146MZogLbbGdi665stB7VhLnZwDA/index.part01",
+        "chars": 218527,
+        "gitBlob": "6ba8e2a8fb9f69d244ba4211d53fb0254afe8723"
+      }
+    ]
+  },
+  {
+    "id": "dpl_8Hf3SFqMJceNP6EgaZCQDy3LssuP",
+    "url": "https://japan-enciclopedia-musicologica-qjbn4w8t7-social-academy.vercel.app/",
+    "chars": 513581,
+    "title": "Japan — Enciclopédia Musicológica 4.1",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_8Hf3SFqMJceNP6EgaZCQDy3LssuP/index.part00",
+        "chars": 300000,
+        "gitBlob": "787a532b99d9850ef988ba7bb0c4daea9bffd469"
+      },
+      {
+        "file": "archive/vercel-history/dpl_8Hf3SFqMJceNP6EgaZCQDy3LssuP/index.part01",
+        "chars": 213581,
+        "gitBlob": "79e01e867a66b67b83477a3c71938bc68bb5bd1b"
+      }
+    ]
+  }
+]
