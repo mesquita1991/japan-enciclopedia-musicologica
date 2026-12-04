@@ -1,0 +1,72 @@
+[
+  {
+    "path": "archive/v5.1/semantic-core.js",
+    "source": "https://japan-enciclopedia-musicologica-5z3mijpyo-social-academy.vercel.app/semantic-core.js",
+    "chars": 10895,
+    "parts": [
+      {
+        "file": "archive/v5.1/semantic-core.js",
+        "chars": 10895,
+        "gitBlob": "25fd15961bcab59545a344253d0b745f82f53c6c"
+      }
+    ]
+  },
+  {
+    "path": "archive/v5.1/semantic-ui.js",
+    "source": "https://japan-enciclopedia-musicologica-5z3mijpyo-social-academy.vercel.app/semantic-ui.js",
+    "chars": 6514,
+    "parts": [
+      {
+        "file": "archive/v5.1/semantic-ui.js",
+        "chars": 6514,
+        "gitBlob": "b9a6f31a866c881f4a01abda4f78dfc22c3ceb40"
+      }
+    ]
+  },
+  {
+    "path": "archive/v5.1/semantic.css",
+    "source": "https://japan-enciclopedia-musicologica-5z3mijpyo-social-academy.vercel.app/semantic.css",
+    "chars": 917,
+    "parts": [
+      {
+        "file": "archive/v5.1/semantic.css",
+        "chars": 917,
+        "gitBlob": "01eaeaac3dba3e11c40fd99ab7c9a2656dd3ca11"
+      }
+    ]
+  },
+  {
+    "path": "archive/v5.1/semantic-audit.json",
+    "source": "https://japan-enciclopedia-musicologica-5z3mijpyo-social-academy.vercel.app/semantic-audit.json",
+    "chars": 1808,
+    "parts": [
+      {
+        "file": "archive/v5.1/semantic-audit.json",
+        "chars": 1808,
+        "gitBlob": "cdbcae088a5896df2dcd20ee65909a5e41c71b50"
+      }
+    ]
+  },
+  {
+    "path": "archive/v5.1/index.html",
+    "source": "https://japan-enciclopedia-musicologica-5z3mijpyo-social-academy.vercel.app/",
+    "chars": 866896,
+    "parts": [
+      {
+        "file": "archive/v5.1/index.html.part00",
+        "chars": 300000,
+        "gitBlob": "d39876f05686d5c1b6b37bad685fd6f8e36084b9"
+      },
+      {
+        "file": "archive/v5.1/index.html.part01",
+        "chars": 300000,
+        "gitBlob": "b2321129ba61e33eaec9e3b3d50c6e7d7a79f1b1"
+      },
+      {
+        "file": "archive/v5.1/index.html.part02",
+        "chars": 266896,
+        "gitBlob": "47a2f3237036f05b20a67818f76d6c5d4dfa86b3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "version": "5.1",
+  "tests": {
+    "canonicalCounts": {
+      "person": 5,
+      "source": 298,
+      "artist": 57,
+      "release-group": 13,
+      "catalog": 362,
+      "release-candidate": 348,
+      "edition": 4,
+      "occurrence": 1112,
+      "work-candidate": 744,
+      "recording-candidate": 1030,
+      "work": 40,
+      "recording": 82,
+      "name": 52,
+      "instrument": 13,
+      "concert": 1,
+      "essay": 10,
+      "criticism": 5,
+      "interview": 1
+    },
+    "totalEntities": 4177,
+    "relations": 24563,
+    "assertions": 7303,
+    "issues": {
+      "duplicateIds": 0,
+      "dangling": 0,
+      "unmappedClaims": 0,
+      "sourceOccurrences": 1112,
+      "modeledOccurrences": 1112
+    },
+    "legacy": {
+      "groups": 780,
+      "occurrences": 1112,
+      "recordings": 82,
+      "works": 40,
+      "edges": 13,
+      "multiple": 232,
+      "credits": 146,
+      "archive": 0
+    },
+    "deterministic": true,
+    "catalogPreserved": true,
+    "workCount": true,
+    "recordingCount": true,
+    "allHistorySources": true,
+    "sourcesWithEdges": 296,
+    "duplicateResourceUrls": 0,
+    "directPlaybackEdges": 8,
+    "unmappedSourceAssertions": 0,
+    "ghostSearch": [
+      "Ghosts"
+    ],
+    "concerts": [
+      {
+        "label": "Nippon Budokan, Tóquio · 1980-03-27",
+        "relations": 17
+      }
+    ],
+    "syntaxErrors": []
+  },
+  "checks": {
+    "latestBase": "Japan — Enciclopédia Musicológica 4.3.3",
+    "latestRecords": 362,
+    "latestCurated": 85,
+    "dataUnchanged": true,
+    "provenanceUnchanged": true,
+    "semanticPanel": true,
+    "shellRoute": true,
+    "newMenu": true,
+    "originalScriptCount": 5,
+    "syntaxErrors": []
+  },
+  "validation": "Production graph engine and pure semantic core executed against a minimal DOM mock, not a browser."
+}
