@@ -1,0 +1,112 @@
+{
+  "version": "5.2",
+  "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/graph.json",
+  "deployment": "dpl_2pEb6fzqRrxCvSzoboKYEu7YBoQW",
+  "encoding": "UTF-8",
+  "codec": "lz77-literal128-match130-offset16be-v1",
+  "bytes": 17410241,
+  "sha256": "6c4b54c9cabb5fabda26fdc73aeb9682d6efb3f54bd0b4d2591a247add1128c0",
+  "expected": {
+    "entities": 4212,
+    "relations": 24714,
+    "assertions": 7356
+  },
+  "segments": [
+    {
+      "file": "parts/00.lz",
+      "bytes": 1500000,
+      "sha256": "e1fa4f9da18e93e38bd2b7ca8cbea2da83340bc0868ee99688870d17a8eba88e",
+      "packedSHA256": "ca963b694936503f0bafa7b8dc5ae22df12970a79ca4650eea6c63ce6f62e140",
+      "gitBlob": "dd7cd45944b978dd671ef62afd8c1fe4d1e31ad0",
+      "packedBytes": 256174
+    },
+    {
+      "file": "parts/01.lz",
+      "bytes": 1500000,
+      "sha256": "5df49d8ed13e6df6fbffec6a64f2424d7064208cb2f1bb159752a4b5f24b9f06",
+      "packedSHA256": "a2cf9bc75461af9d5a41826c9f67ee5ca644886776edad917bb94495266458f5",
+      "gitBlob": "bf8a0b229fd93e036b8e416b935fd77bab902b1d",
+      "packedBytes": 116590
+    },
+    {
+      "file": "parts/02.lz",
+      "bytes": 1500000,
+      "sha256": "68eddc403306de9379c12fc9b8bd0872c613bd8f11818ab4317063229a842682",
+      "packedSHA256": "143ca5a84ab574033558d4a654bd6bc413ea9f5deaf2a63015f349dcdb0d1d82",
+      "gitBlob": "bc60c34875c9bb8db74bc2034fc7d2ef5ea9fd5a",
+      "packedBytes": 111934
+    },
+    {
+      "file": "parts/03.lz",
+      "bytes": 1500000,
+      "sha256": "3e7382b108a50ed35ef37cea70f7284d29f162308b23ad34f03a60a4b2c569ff",
+      "packedSHA256": "3e98b14f3049a061930df221faf0efab00abd2b482bb553bb45059f085c286f0",
+      "gitBlob": "4a4b5108df25f0b6177f2687d2b4e96fc54b0f19",
+      "packedBytes": 112339
+    },
+    {
+      "file": "parts/04.lz",
+      "bytes": 1500000,
+      "sha256": "87dbbfeb47923c5ec4e17d818b55b7de6316ee4eacf74aa3b266eb2efd075759",
+      "packedSHA256": "e9e30d241772b889f38aa0ee3b09d70a9f79155e4d94801ab09462c174190009",
+      "gitBlob": "2b42b9742ab79a27474a33afeb2da5880028f426",
+      "packedBytes": 86634
+    },
+    {
+      "file": "parts/05.lz",
+      "bytes": 1500000,
+      "sha256": "cadc54d3e6587e6c07c9cdc3b8e84529e09325acc20c5ed5e156b03d63f7a840",
+      "packedSHA256": "ad62e49714c0b78b6cb95b54d4f756b3959738c61ed562c838f436a6fb1a9ec4",
+      "gitBlob": "a28e56787f97e65796a4023c6ef9bbddc20bbf25",
+      "packedBytes": 92537
+    },
+    {
+      "file": "parts/06.lz",
+      "bytes": 1500000,
+      "sha256": "452af8e28a626d8360f14cf69178b017bd6bf1e6b367e279a6b711e8e6c679fa",
+      "packedSHA256": "0cbe90514665ddd76656a52ea2cd9a36723c194a933f2c5bfc6a370c6821301f",
+      "gitBlob": "eb784f3cfc7c7257201022e472de05a7fb49b73b",
+      "packedBytes": 101589
+    },
+    {
+      "file": "parts/07.lz",
+      "bytes": 1500000,
+      "sha256": "1ab083874e39f6977dc195d8f370e4f30a9ddc39ad47f98399ef5a7e6ecc4b6b",
+      "packedSHA256": "e9b96ffdce1e59fe58d251a22ea609dad6f9b0f3eee92c6f4f24c26ee3f4a1b5",
+      "gitBlob": "b46b76ddf5e608fde0c17046251a77e720e78ee0",
+      "packedBytes": 112147
+    },
+    {
+      "file": "parts/08.lz",
+      "bytes": 1500000,
+      "sha256": "b7b067d614352a4e507b59d2d8191de406d7fe21aa7c51e07d9999e00634c0e1",
+      "packedSHA256": "9f442eff7400722941a16109eaefc4c167f48a0eafa9d5e627452b47fd911dd0",
+      "gitBlob": "e37e5c10798e054009e67a71c533bbedae6deb1c",
+      "packedBytes": 167097
+    },
+    {
+      "file": "parts/09.lz",
+      "bytes": 1500000,
+      "sha256": "a9664688f358ab839ff5d9de817215082bf8434256626ca4538b4b99b31f61b2",
+      "packedSHA256": "5615d51172a5a747d34847583ec8ea65f610bbf68add009f24f2a0414cb427c3",
+      "gitBlob": "33e264a04cc75c2035b322fbd8500187240fdf11",
+      "packedBytes": 161691
+    },
+    {
+      "file": "parts/10.lz",
+      "bytes": 1500000,
+      "sha256": "2c3ff939ed6dac788ff1fabe24afac681d7172424e2b0dd55ffcc895caf65e24",
+      "packedSHA256": "5db1cb578aaae323eb42e8df56ea63d58f755aa09c1f044a7547dbd68b378bde",
+      "gitBlob": "b66a86923fc16d14a98394cf2c9dd78cc50ffb6e",
+      "packedBytes": 173225
+    },
+    {
+      "file": "parts/11.lz",
+      "bytes": 910241,
+      "sha256": "63a18b14cfb3678ac8a72873f39a0b5610e3bd74cf40b54b952eda62655728c2",
+      "packedSHA256": "09dacbbf307a500f885e2add0ba4c27d0ab0524ed8d04d108134df531f2f6388",
+      "gitBlob": "b566acdc501d9423bc7bdc756ad65cb8ab9e7432",
+      "packedBytes": 108203
+    }
+  ]
+}
