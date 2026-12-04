@@ -1,0 +1,37 @@
+[
+  {
+    "path": "archive/v5.2/rendered/index.html",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/",
+    "chars": 4980
+  },
+  {
+    "path": "archive/v5.2/rendered/app.js",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/app.js",
+    "chars": 2163
+  },
+  {
+    "path": "archive/v5.2/rendered/style.css",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/style.css",
+    "chars": 3210
+  },
+  {
+    "path": "archive/v5.2/rendered/audit.json",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/audit.json",
+    "chars": 749
+  },
+  {
+    "path": "archive/v5.2/rendered/robots.txt",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/robots.txt",
+    "chars": 95
+  },
+  {
+    "path": "archive/v5.2/rendered/sitemap.xml",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/sitemap.xml",
+    "chars": 24564
+  },
+  {
+    "path": "archive/v5.2/rendered/sample-person.html",
+    "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/e/80e7e07dc757c341.html",
+    "chars": 173487
+  }
+]

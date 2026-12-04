@@ -1,0 +1,37 @@
+{
+  "version": "5.2",
+  "counts": {
+    "person": 5,
+    "source": 313,
+    "artist": 57,
+    "release-group": 16,
+    "catalog": 362,
+    "release-candidate": 345,
+    "edition": 4,
+    "occurrence": 1112,
+    "work-candidate": 744,
+    "recording-candidate": 1030,
+    "work": 40,
+    "recording": 82,
+    "name": 52,
+    "instrument": 13,
+    "concert": 10,
+    "essay": 10,
+    "criticism": 5,
+    "interview": 4,
+    "photo-collection": 4,
+    "equipment": 4
+  },
+  "entities": 4212,
+  "relations": 24714,
+  "assertions": 7356,
+  "externalClaims": 29,
+  "issues": {
+    "duplicateIds": 0,
+    "dangling": 0,
+    "missingClaims": 0
+  },
+  "pages": 4212,
+  "indexable": 254,
+  "validation": "model and generated routes; no remote browser claim"
+}
