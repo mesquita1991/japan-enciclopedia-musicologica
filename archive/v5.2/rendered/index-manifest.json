@@ -1,0 +1,37 @@
+{
+  "source": "https://japan-enciclopedia-musicologica-5ibtj4fgv-social-academy.vercel.app/index.json",
+  "chars": 1692676,
+  "count": 4212,
+  "segments": [
+    {
+      "file": "archive/v5.2/rendered/index.part00",
+      "chars": 300000,
+      "gitBlob": "c09d8a959279e830fc8a0c93cfbe4f5d121ee71e"
+    },
+    {
+      "file": "archive/v5.2/rendered/index.part01",
+      "chars": 300000,
+      "gitBlob": "8e9d6120ace2ce2eea1ab8a8116304057905b154"
+    },
+    {
+      "file": "archive/v5.2/rendered/index.part02",
+      "chars": 300000,
+      "gitBlob": "2b9b7c230e630470d3113f38b17674630c28fd8f"
+    },
+    {
+      "file": "archive/v5.2/rendered/index.part03",
+      "chars": 300000,
+      "gitBlob": "6490b164d439ca65c31e37916dddf2f6f5151b4e"
+    },
+    {
+      "file": "archive/v5.2/rendered/index.part04",
+      "chars": 300000,
+      "gitBlob": "8b3e6cb194f0dbcb9aece08e7b7cd24cb846de86"
+    },
+    {
+      "file": "archive/v5.2/rendered/index.part05",
+      "chars": 192676,
+      "gitBlob": "7e42c06e656a3dc5ca41ff5e90c096858ffdac39"
+    }
+  ]
+}
