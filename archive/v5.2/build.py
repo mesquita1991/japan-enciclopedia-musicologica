@@ -62,6 +62,10 @@ def main():
     for name in ("robots.txt","sitemap.xml"):
         write(out/name,read(R/name).replace("https://japan-enciclopedia-musicologica.vercel.app/",url))
     write(out/".nojekyll","")
+    import xml.etree.ElementTree as ET
+    original_sitemap=ET.fromstring(read(R/"sitemap.xml"))
+    indexable={urlparse(x.text).path for x in original_sitemap.findall(".//{*}loc")}
+    require(len(indexable)==255 and "/" in indexable and indexable-{"/"} <= set(paths.values()),"sitemap coverage")
     labels={k:html.unescape(v) for k,v in re.findall(r'<option value="([^"]+)">([^<]+?) \(\d+\)</option>',source)}
     header=re.search(r"<body>([\s\S]*?)<main\b",home).group(1)
     footer=re.search(r"(<footer>[\s\S]*?</footer>)",home).group(1)
@@ -108,7 +112,7 @@ def main():
             for f in byconf[id]:
                 body.append('<article class="claim"><strong>'+esc(f.get("status",""))+'</strong><p>'+esc(f.get("description",""))+'</p><p>'+esc(f.get("decision",""))+'</p><details><summary>Registro integral do conflito</summary><pre>'+esc(f)+'</pre></details></article>')
         meta=f'{label} — {typ}. {n["status"]}'
-        noindex='' if index[id].get("identified") else '<meta name="robots" content="noindex,follow">'
+        noindex='' if path in indexable else '<meta name="robots" content="noindex,follow">'
         doc=f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(label)} · Japan</title><meta name="description" content="{esc(meta)}">{noindex}<link rel="canonical" href="{esc(url+path[1:])}"><link rel="stylesheet" href="{esc(prefix+"style.css")}"></head><body>{header}<main id="main" tabindex="-1">{"".join(body)}</main>{footer}</body></html>'
         write(out/path[1:],doc)
     require(len(list((out/"e").glob("*.html")))==4212 and all((out/p[1:]).is_file() for p in paths.values()),"route existence")
