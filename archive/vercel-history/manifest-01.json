@@ -1,0 +1,71 @@
+[
+  {
+    "id": "dpl_HnbkM6HWzxjfTYwNQM1ikFo3xJzb",
+    "url": "https://japan-enciclopedia-musicologica-p0tafjxr5-social-academy.vercel.app/",
+    "chars": 806704,
+    "title": "Japan — Enciclopédia Musicológica 4.3.2",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_HnbkM6HWzxjfTYwNQM1ikFo3xJzb/index.part00",
+        "chars": 300000,
+        "gitBlob": "eeaf169d050576cd3104f087be50582fa87b7605"
+      },
+      {
+        "file": "archive/vercel-history/dpl_HnbkM6HWzxjfTYwNQM1ikFo3xJzb/index.part01",
+        "chars": 300000,
+        "gitBlob": "1dfd1e2eee8f82794d9ffbb89da5956b59a9ed8a"
+      },
+      {
+        "file": "archive/vercel-history/dpl_HnbkM6HWzxjfTYwNQM1ikFo3xJzb/index.part02",
+        "chars": 206704,
+        "gitBlob": "7041c99c06721745a33c0598c8e5f25bb46d93e9"
+      }
+    ]
+  },
+  {
+    "id": "dpl_FLpJM94upYpnKvft9CPMLTEr5Yu9",
+    "url": "https://japan-enciclopedia-musicologica-imv03lolm-social-academy.vercel.app/",
+    "chars": 693264,
+    "title": "Japan — Enciclopédia Musicológica 4.3.1",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_FLpJM94upYpnKvft9CPMLTEr5Yu9/index.part00",
+        "chars": 300000,
+        "gitBlob": "8f753fb002e06df863ed1f0bf805c6144a790d19"
+      },
+      {
+        "file": "archive/vercel-history/dpl_FLpJM94upYpnKvft9CPMLTEr5Yu9/index.part01",
+        "chars": 300000,
+        "gitBlob": "77c325cfac0b0e9de0c4e38c19a2def1f797b18a"
+      },
+      {
+        "file": "archive/vercel-history/dpl_FLpJM94upYpnKvft9CPMLTEr5Yu9/index.part02",
+        "chars": 93264,
+        "gitBlob": "d7c1058239dcc00593ea68e08af6581129db1800"
+      }
+    ]
+  },
+  {
+    "id": "dpl_4bWGbGVHA3BPS4oZKDpGa6wX56Zc",
+    "url": "https://japan-enciclopedia-musicologica-hbxck7sde-social-academy.vercel.app/",
+    "chars": 680974,
+    "title": "Japan — Enciclopédia Musicológica 4.3",
+    "parts": [
+      {
+        "file": "archive/vercel-history/dpl_4bWGbGVHA3BPS4oZKDpGa6wX56Zc/index.part00",
+        "chars": 300000,
+        "gitBlob": "dea48368deb77efc5863910fbdafcc4b191d7b96"
+      },
+      {
+        "file": "archive/vercel-history/dpl_4bWGbGVHA3BPS4oZKDpGa6wX56Zc/index.part01",
+        "chars": 300000,
+        "gitBlob": "4b02fbbbf7e7aa8f3b87ff93983d6076bef90418"
+      },
+      {
+        "file": "archive/vercel-history/dpl_4bWGbGVHA3BPS4oZKDpGa6wX56Zc/index.part02",
+        "chars": 80974,
+        "gitBlob": "89fb9b587f4712f1a6445dcbe660b89fab839b7f"
+      }
+    ]
+  }
+]
