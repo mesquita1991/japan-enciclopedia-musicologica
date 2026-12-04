@@ -1,0 +1,63 @@
+name: Publish validated Japan 5.2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'archive/v5.2/**'
+      - 'index.html'
+      - '.github/workflows/publish-v52.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: japan-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild previously homologated source
+        run: |
+          python3 archive/v5.2/build.py
+          node --check dist-v52/app.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-v52
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify public HTTP and byte-level preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          site=https://mesquita1991.github.io/japan-enciclopedia-musicologica/
+          dir="$(mktemp -d)"
+          for file in index.html graph.json index.json legacy.html e/80e7e07dc757c341.html audit.json; do
+            mkdir -p "$dir/$(dirname "$file")"
+            valid=0
+            for attempt in $(seq 1 12); do
+              if status=$(curl -LsS --max-time 45 -o "$dir/$file" -w '%{http_code}' "$site$file") && [ "$status" = 200 ] && cmp -s "dist-v52/$file" "$dir/$file"; then
+                echo "HTTP 200, exact: $file"
+                valid=1
+                break
+              fi
+              sleep 5
+            done
+            [ "$valid" = 1 ] || { echo "Verification failed: $file"; exit 1; }
+          done
+          status=$(curl -LsS --max-time 45 -o "$dir/home.html" -w '%{http_code}' "$site")
+          [ "$status" = 200 ]
+          cmp -s "$dir/home.html" dist-v52/index.html
+          sha256sum "$dir/graph.json"
+          echo "PUBLIC VERIFICATION PASS"
